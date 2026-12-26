@@ -19,10 +19,10 @@ Original file is located at
 
 import os
 
-os.environ["GOOGLE_API_KEY"] = "AIzaSyBfGiNUJ3RWKMAtbU8g7DW46xiKLqokWDY"
+os.environ["GOOGLE_API_KEY"] = "API_KEY"
 
 os.environ["LANGCHAIN_TRACING_V2"] = "true"
-os.environ["LANGCHAIN_API_KEY"] = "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"
+os.environ["LANGCHAIN_API_KEY"] = "API_KEY"
 os.environ["LANGCHAIN_PROJECT"] = "rag-chatbot"
 
 # LLM using LangChain
